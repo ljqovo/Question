@@ -19,7 +19,7 @@
    * 检查AMC板卡 PCB 走线布局，发现存在毛刺的信号走线普遍靠近电源芯片（**`LTM4646`**）。
    * 使用示波器探头直接探测 `LTM4646` 周边，发现其开关噪声频率与 IO 信号上的毛刺频率一致。
    * 使用频谱仪在电源芯片附近测试发现在357KHz时会有尖峰，该频率与`LTM4646`的电源开关频率一致。
-   * <img width="1032" height="776" alt="Screen_0052" src="https://github.com/user-attachments/assets/d4d38654-947d-4bc4-8b61-157ac56a946e" />
+     <img width="1032" height="776" alt="Screen_0052" src="https://github.com/user-attachments/assets/d4d38654-947d-4bc4-8b61-157ac56a946e" />
 
 2. **传输链路与探头负载效应实验**：
    * 将 AMC 板卡接入 RTM 后转板，通过 RTM 上的 LEMO 头输出方波信号。
