@@ -2,9 +2,14 @@
 
 ### 1. 问题描述
 烧录FPGA工程(使FPGA的IO口固定输出1MHz,80%占空比的方波)输出方波时，使用直通RTM板卡(信号从连接器直出到排针，中间不经任何器件)
-测量其输出的 IO 信号发现部分 IO 引脚存在明显毛刺，而另一些 IO 引脚正常，且**检查AMC板卡的原理图后发现ZYNQ芯片同一 Bank 上的 IO 也存在部分有毛刺、部分无毛刺**的现象。
+测量其输出的 IO 信号发现部分 IO 引脚存在明显毛刺，而另一些 IO 引脚正常，且**检查AMC板卡的原理图后发现ZYNQ芯片同一 Bank 上的 IO 也存在部分有毛刺、部分无毛刺**的现象。  
+  
+无毛刺图片：  
 <img width="1024" height="600" alt="AB16_D7-" src="https://github.com/user-attachments/assets/88a126ef-97ee-4368-bd0b-76851783a326" />  
-<img width="1024" height="600" alt="AA23_OUT0-" src="https://github.com/user-attachments/assets/10a3a1ef-98e5-45b4-be30-0a5388909279" />
+
+有毛刺图片：  
+<img width="1024" height="600" alt="AA23_OUT0-" src="https://github.com/user-attachments/assets/10a3a1ef-98e5-45b4-be30-0a5388909279" />  
+  
 
 
 ---
